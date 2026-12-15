@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: intern-demo
-          image: aaliyathanna/intern-demo:latest
+          image: erineldho/intern-demo:latest
           imagePullPolicy: Always
           ports:
             - name: http
