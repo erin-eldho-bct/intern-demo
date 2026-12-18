@@ -1,1 +1,1 @@
-Application message: Welcome to the application.
+Application message: Welcome to the intern training application.
